@@ -1,0 +1,106 @@
+[
+  {
+    "id": "1",
+    "title": "Truffle Arancini",
+    "description": "Crispy risotto balls infused with black truffle oil and mozzarella heart. A signature starter that melts in your mouth with every bite.",
+    "price": 24,
+    "category": "Appetizers",
+    "isVeg": true,
+    "images": [
+      "https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1599481238505-b8b0537a3f77?auto=format&fit=crop&q=80&w=800"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Wagyu Beef Sliders",
+    "description": "Miniature brioche buns with premium wagyu beef, caramelized onions, and gold leaf garnish. Small in size but explosive in flavor.",
+    "price": 42,
+    "category": "Appetizers",
+    "isVeg": false,
+    "images": [
+      "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1550317144-b3fffa5f51cd?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1512410751605-dc9698f1b8f0?auto=format&fit=crop&q=80&w=800"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Lobster Thermidor",
+    "description": "Succulent lobster tail baked in a rich cognac-cream sauce with Gruyere cheese. Perfectly seasoned and presented in the shell for a dramatic dining experience.",
+    "price": 85,
+    "category": "Main Course",
+    "isVeg": false,
+    "images": [
+      "https://www.seriouseats.com/thmb/WoGZrLtBwKNxCy6h62fM9ht-Lus=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/20250212-SEA-LobsterThermidor-AmandaSuarez-hero-1d4d6f1652e649b1a883fffb54dd2c2e.jpg",
+      "https://lobsteranywhere.com/wp-content/uploads/2016/09/How-to-make-Lobster-Thermidor.jpg",
+      "https://entertainingwithbeth.com/wp-content/uploads/2018/05/LobsterThermidor_Featured1.jpg"
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Saffron Scented Risotto",
+    "description": "Creamy arborio rice with hand-picked saffron threads, asparagus, and parmesan crisps. A vegetarian masterpiece that exudes luxury.",
+    "price": 38,
+    "category": "Main Course",
+    "isVeg": true,
+    "images": [
+      "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1466632346940-990b035d2100?auto=format&fit=crop&q=80&w=800"
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Filet Mignon Rossini",
+    "description": "Prime beef tenderloin topped with seared foie gras and Madeira wine reduction. The ultimate indulgence for true steak connoisseurs.",
+    "price": 95,
+    "category": "Main Course",
+    "isVeg": false,
+    "images": [
+      "https://www.tastefrance.com/sites/default/files/2024-11/TFM_Tournedos-Rossini.jpg",
+      "https://coupleinthekitchen.com/wp-content/uploads/2023/10/10-_DSC6334-720x405.jpg",
+      "https://gordonramsaymeals.com/wp-content/uploads/2025/12/tournedos_rossini-500x500.webp"
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Gold Dust Chocolate Fondant",
+    "description": "Warm dark chocolate cake with a molten center, served with 24K edible gold dust and vanilla bean gelato.",
+    "price": 28,
+    "category": "Desserts",
+    "isVeg": true,
+    "images": [
+      "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1571506191039-6667c4829904?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&q=80&w=800"
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Vintage Crystal Martini",
+    "description": "Ultra-premium vodka, dry vermouth, and a single diamond-shaped ice sphere. Served in a Waterford crystal glass.",
+    "price": 32,
+    "category": "Signature Cocktails",
+    "isVeg": true,
+    "images": [
+      "https://theriedelshop.co.uk/cdn/shop/articles/The_Vampire_s_Kiss_Martini_Cocktail_3ff5aae2-8f80-4672-87b9-b858f64799a5.jpg?v=1762419979",
+      "https://theriedelshop.co.uk/cdn/shop/articles/The_Vampire_s_Kiss_Martini_Cocktail_3ff5aae2-8f80-4672-87b9-b858f64799a5.jpg?v=1762419979",
+      "https://theriedelshop.co.uk/cdn/shop/articles/The_Vampire_s_Kiss_Martini_Cocktail_3ff5aae2-8f80-4672-87b9-b858f64799a5.jpg?v=1762419979"
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Wild Mushroom Carpaccio",
+    "description": "Thinly sliced porcini mushrooms, lemon-thyme oil, and aged balsamic pearls. An earthy, delicate appetizer that celebrates forest flavors.",
+    "price": 26,
+    "category": "Appetizers",
+    "isVeg": true,
+    "images": [
+      "https://www.australianmushrooms.com.au/wp-content/uploads/2023/02/mushroom-carpaccio-700x525.png",
+      "https://www.australianmushrooms.com.au/wp-content/uploads/2023/02/mushroom-carpaccio-700x525.png",
+      "https://www.australianmushrooms.com.au/wp-content/uploads/2023/02/mushroom-carpaccio-700x525.png"
+    ]
+  }
+]
